@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IA e Realidades Sociais</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f7f9;
+            color: #222;
+        }
+
+        header {
+            background: #00695c;
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        header h1 {
+            margin: 0 0 12px;
+            font-size: 32px;
+        }
+
+        header p {
+            font-size: 18px;
+            margin: 0;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 22px;
+            border-radius: 15px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.10);
+        }
+
+        h2 {
+            color: #00695c;
+        }
+
+        .cards {
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            flex: 1;
+            min-width: 220px;
+            background: #e5f2f0;
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        .card h3 {
+            color: #00695c;
+            margin-top: 0;
+        }
+
+        select {
+            width: 100%;
+            padding: 12px;
+            font-size: 16px;
+            border: 2px solid #00695c;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+
+        button {
+            background: #00695c;
+            color: white;
+            border: none;
+            padding: 12px 22px;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            opacity: 0.85;
+        }
+
+        #resultado {
+            display: none;
+            margin-top: 20px;
+            padding: 20px;
+            background: #eef7f5;
+            border-radius: 10px;
+            line-height: 1.6;
+        }
+
+        .alerta {
+            border-left: 6px solid #00695c;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🤖 IA e Realidades Sociais</h1>
+    <p>Como a Inteligência Artificial pode ajudar a compreender e transformar a sociedade</p>
+</header>
+
+<main>
+
+    <section class="alerta">
+        <h2>🌎 O que são realidades sociais?</h2>
+
+        <p>
+            Realidades sociais são as diferentes condições em que as pessoas
+            vivem. Elas envolvem temas como educação, saúde, transporte,
+            meio ambiente, segurança e acesso à tecnologia.
+        </p>
+
+        <p>
+            A análise dessas situações pode ajudar a identificar problemas
+            e buscar maneiras de melhorar a vida das pessoas.
+        </p>
+    </section>
+
+    <section>
+        <h2>🤖 Onde a IA pode ajudar?</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>📊 Analisar dados</h3>
+                <p>
+                    A IA pode analisar grandes quantidades de informações
+                    para encontrar padrões e ajudar a compreender problemas.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🔎 Identificar necessidades</h3>
+                <p>
+                    Dados podem ajudar pesquisadores e organizações a
+                    identificar regiões ou grupos que precisam de mais atenção.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>💡 Criar soluções</h3>
+                <p>
+                    A tecnologia pode auxiliar na criação e avaliação de
+                    propostas para diferentes problemas sociais.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section>
+        <h2>🎯 Escolha uma realidade social</h2>
+
+        <p>
+            Escolha um tema abaixo para descobrir uma possível contribuição
+            da Inteligência Artificial.
+        </p>
+
+        <select id="tema">
+            <option value="">Selecione um tema</option>
+            <option value="educacao">Educação</option>
+            <option value="saude">Saúde</option>
+            <option value="meioambiente">Meio ambiente</option>
+            <option value="transporte">Transporte</option>
+        </select>
+
+        <button onclick="analisarTema()">
+            🔍 Analisar
+        </button>
+
+        <div id="resultado"></div>
+    </section>
+
+    <section>
+        <h2>⚠️ Tecnologia também exige responsabilidade</h2>
+
+        <p>
+            A Inteligência Artificial não deve ser vista como uma solução
+            automática para todos os problemas. Seus resultados precisam ser
+            analisados por pessoas.
+        </p>
+
+        <p>
+            Também é importante cuidar da privacidade, verificar os dados
+            utilizados e evitar decisões injustas ou discriminatórias.
+        </p>
+    </section>
+
+    <section class="alerta">
+        <h2>💡 Transformar começa com compreender</h2>
+
+        <p>
+            Quando usamos dados e tecnologia de maneira responsável, podemos
+            compreender melhor determinados problemas sociais e contribuir
+            para encontrar soluções.
+        </p>
+
+        <p>
+            A IA é uma ferramenta. A transformação social depende também
+            das pessoas, das comunidades e das decisões tomadas pela sociedade.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>Projeto: O uso da IA para compreender e transformar realidades sociais</p>
+</footer>
+
+<script>
+
+    function analisarTema() {
+
+        const tema = document.getElementById("tema").value;
+        const resultado = document.getElementById("resultado");
+
+        if (tema === "") {
+            resultado.style.display = "block";
+            resultado.innerHTML =
+                "⚠️ Primeiro, escolha um tema.";
+            return;
+        }
+
+        let texto = "";
+
+        if (tema === "educacao") {
+
+            texto =
+                "<strong>📚 Educação:</strong><br>" +
+                "A IA pode ajudar a analisar dados educacionais, " +
+                "identificar dificuldades de aprendizagem e apoiar " +
+                "a criação de estratégias para melhorar o ensino.";
+
+        } else if (tema === "saude") {
+
+            texto =
+                "<strong>🏥 Saúde:</strong><br>" +
+                "A IA pode auxiliar profissionais na análise de dados " +
+                "e na identificação de padrões. Ela deve ser utilizada " +
+                "com responsabilidade e supervisão humana.";
+
+        } else if (tema === "meioambiente") {
+
+            texto =
+                "<strong>🌱 Meio ambiente:</strong><br>" +
+                "A IA pode analisar dados ambientais, ajudar a acompanhar " +
+                "mudanças e contribuir para o planejamento de ações " +
+                "de preservação.";
+
+        } else if (tema === "transporte") {
+
+            texto =
+                "<strong>🚌 Transporte:</strong><br>" +
+                "A análise de dados pode ajudar a identificar horários " +
+                "de maior movimento e melhorar o planejamento dos " +
+                "sistemas de transporte.";
+
+        }
+
+        resultado.style.display = "block";
+        resultado.innerHTML = texto;
+    }
+
+</script>
+
+</body>
+</html>
